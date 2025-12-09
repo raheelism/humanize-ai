@@ -5,3 +5,6 @@
 # LangGraph
 .langgraph_api/
 .env
+app/__pycache__/__init__.cpython-312.pyc
+app/api/__pycache__/__init__.cpython-312.pyc
+*.pyc
